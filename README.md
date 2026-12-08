@@ -49,8 +49,9 @@ Open the local address shown by Vite, usually `http://localhost:5173/`.
 npm run build
 npm run preview
 ```
+## Live Website link
 
-'''bash
+```bash
 This is the live website link:
 https://movies-reviewers.netlify.app/
-'''
+```
