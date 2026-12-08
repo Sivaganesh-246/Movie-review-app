@@ -55,3 +55,8 @@ npm run preview
 This is the live website link:
 https://movies-reviewers.netlify.app/
 ```
+## AUTHOR
+
+```bash
+Sivaganesh S
+```
